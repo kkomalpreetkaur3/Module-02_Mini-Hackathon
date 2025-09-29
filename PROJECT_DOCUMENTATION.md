@@ -2,19 +2,20 @@
 
 ## Project Overview
 
-[Provide a brief summary of the project, including the theme and objectives.]
+This project is a small business website for a restaurant called Tasty Bites.The website is designed to be responsive and user-friendly, showcasing the restaurant's menu, contact information and so on. The objective is to encourages customers to explore the menu and place orders.
 
 ## Team Members:
 
--   Name 1
--   Name 2
--   Name 3
+-   Komalpreet Kaur
+-   Jashandeep Singh
+-   Muskan Devgan
 
 ## Member Contributions:
 
-### Name 1:
+### Komalpreet Kaur
 
--   Worked on [specific elements] of the webpage.
+-   Worked on header section of the webpage including navigation menu, and "order now" button.
+- Styled the header with responsive design and navigation link hover effects.
 
 ### Name 2:
 
